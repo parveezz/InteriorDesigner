@@ -12,7 +12,8 @@ export default function Navbar() {
       const isActive = (path) => pathname === path;
 
       return (
-            <div className="w-full pt-4 md:pt-6 px-2 md:px-8 relative z-50">
+            <div className="w-full bg-[#E6D6FF] pt-4 md:pt-6 px-2 md:px-8 relative z-50">
+
                   <nav className="bg-white w-full max-w-[1440px] mx-auto rounded-full md:rounded-[2rem] px-4 md:px-6 py-3 md:py-4 flex items-center justify-between shadow-md relative">
 
                         {/* LEFT SIDE: Logo & Links */}
@@ -41,21 +42,21 @@ export default function Navbar() {
                               <div className="hidden lg:flex items-center gap-7 text-[15px] font-medium text-gray-700">
                                     <Link
                                           href="/"
-                                          className={`transition-colors ${isActive('/') ? 'text-black underline decoration-[#D6C6F0] decoration-4 underline-offset-8' : 'hover:text-black'}`}
+                                          className={`transition-colors ${isActive('/') ? 'text-black underline decoration-[#E6D6FF] decoration-4 underline-offset-8' : 'hover:text-black'}`}
                                     >
                                           Home
                                     </Link>
 
                                     <Link
                                           href="/portfolio"
-                                          className={`transition-colors ${isActive('/portfolio') ? 'text-black underline decoration-[#D6C6F0] decoration-4 underline-offset-8' : 'hover:text-black'}`}
+                                          className={`transition-colors ${isActive('/portfolio') ? 'text-black underline decoration-[#E6D6FF] decoration-4 underline-offset-8' : 'hover:text-black'}`}
                                     >
                                           Portfolio
                                     </Link>
 
                                     {/* Desktop Services Dropdown */}
                                     <div className="relative group">
-                                          <button className={`flex items-center gap-1.5 transition-colors py-2 ${pathname.startsWith('/services') ? 'text-black underline decoration-[#D6C6F0] decoration-4 underline-offset-8' : 'hover:text-black'}`}>
+                                          <button className={`flex items-center gap-1.5 transition-colors py-2 ${pathname.startsWith('/services') ? 'text-black underline decoration-[#E6D6FF] decoration-4 underline-offset-8' : 'hover:text-black'}`}>
                                                 Services
                                                 <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" className="group-hover:rotate-180 transition-transform duration-300">
                                                       <path d="m6 9 6 6 6-6" />
@@ -71,21 +72,21 @@ export default function Navbar() {
 
                                     <Link
                                           href="/testimonials"
-                                          className={`transition-colors ${isActive('/testimonials') ? 'text-black underline decoration-[#D6C6F0] decoration-4 underline-offset-8' : 'hover:text-black'}`}
+                                          className={`transition-colors ${isActive('/testimonials') ? 'text-black underline decoration-[#E6D6FF] decoration-4 underline-offset-8' : 'hover:text-black'}`}
                                     >
                                           Testimonials
                                     </Link>
 
                                     <Link
                                           href="/about"
-                                          className={`transition-colors ${isActive('/about') ? 'text-black underline decoration-[#D6C6F0] decoration-4 underline-offset-8' : 'hover:text-black'}`}
+                                          className={`transition-colors ${isActive('/about') ? 'text-black underline decoration-[#E6D6FF] decoration-4 underline-offset-8' : 'hover:text-black'}`}
                                     >
                                           About
                                     </Link>
 
                                     <Link
                                           href="/contact"
-                                          className={`transition-colors ${isActive('/contact') ? 'text-black underline decoration-[#D6C6F0] decoration-4 underline-offset-8' : 'hover:text-black'}`}
+                                          className={`transition-colors ${isActive('/contact') ? 'text-black underline decoration-[#E6D6FF] decoration-4 underline-offset-8' : 'hover:text-black'}`}
                                     >
                                           Contact
                                     </Link>
@@ -146,7 +147,7 @@ export default function Navbar() {
                                           </button>
 
                                           {isServicesOpen && (
-                                                <div className="pl-4 flex flex-col gap-2 border-l-2 border-[#D6C6F0] mt-2 ml-4 animate-in slide-in-from-top-2 duration-200">
+                                                <div className="pl-4 flex flex-col gap-2 border-l-2 border-[#E6D6FF] mt-2 ml-4 animate-in slide-in-from-top-2 duration-200">
                                                       <Link href="/services/residential" onClick={() => setIsOpen(false)} className="text-sm text-gray-500 hover:text-black py-1">Residential Design</Link>
                                                       <Link href="/services/commercial" onClick={() => setIsOpen(false)} className="text-sm text-gray-500 hover:text-black py-1">Commercial Spaces</Link>
                                                       <Link href="/services/3d-rendering" onClick={() => setIsOpen(false)} className="text-sm text-gray-500 hover:text-black py-1">3D Rendering</Link>
